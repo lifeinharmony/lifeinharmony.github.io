@@ -86,6 +86,8 @@ img { display: block; max-width: 100%; height: auto; }
 .leitsatz { font-weight: 700; color: var(--tinte) !important; }
 
 /* Verleih */
+.verleih-kopf { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px clamp(28px, 5vw, 64px); align-items: center; }
+.verleih-logo { width: clamp(160px, 20vw, 230px); }
 .gruende { display: grid; gap: 14px; }
 .grund { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 8px 22px; align-items: baseline; padding-bottom: 14px; border-bottom: 1px solid var(--linie); }
 .grund:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -142,4 +144,6 @@ img { display: block; max-width: 100%; height: auto; }
   .hero .innen, .drei, .zwei, .schritte { grid-template-columns: minmax(0, 1fr); }
   .hero img { max-width: 300px; margin-inline: auto; }
   .grund { grid-template-columns: minmax(0, 1fr); }
+  .verleih-kopf { grid-template-columns: minmax(0, 1fr); }
+  .verleih-logo { width: 150px; order: -1; }
 }
