@@ -20,6 +20,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 16px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0;
+  min-height: 100vh;
   color: var(--tinte);
   background: #EBE3D6 linear-gradient(170deg, #D0DCD0 0, #DDDFD2 500px, #E8E2D4 1100px, #EBE3D6 100%) no-repeat;
   font-family: "Nunito", "Segoe UI", system-ui, sans-serif;
@@ -134,6 +135,8 @@ img { display: block; max-width: 100%; height: auto; }
 .rechtstext h1 { font-size: clamp(2rem, 4.5vw, 2.6rem); margin-bottom: 6px; }
 .rechtstext h2 { font-size: 1.3rem; font-weight: 600; margin-top: 16px; }
 .rechtstext a { color: var(--gruen-dunkel); font-weight: 600; overflow-wrap: anywhere; }
+.rechtstext .knopf { color: #fff; }
+.rechtstext .knopf.leise { color: var(--gruen); }
 
 @media (max-width: 900px) {
   .drei, .schritte { grid-template-columns: repeat(2, minmax(0, 1fr)); }
